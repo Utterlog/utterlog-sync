@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Build artifacts
+*.zip
+dist/
+
+# Dependencies (if composer is ever used)
+vendor/
+composer.lock
+
+# WordPress local development
+wp-config.php
+wp-content/
+
+# Logs
+*.log
+debug.log
